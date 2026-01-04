@@ -1,6 +1,7 @@
 .body {
   background-color: rgb(247, 213, 235);
 }
+
 .navbar-brand {
   color: #cf08b5;
 }
@@ -75,15 +76,24 @@
   margin-bottom: 2;
 }
 .table {
-  margin-top: 0 !important;
-  margin-bottom: 0 !important;
+  margin-top: 0 auto;
+  width: 80%;
 }
+
 .judul {
-  background: ;
   color: #813476;
   text-align: center;
-  margin-bottom: 0px;
+  margin-bottom: 12px;
 }
+.table th {
+  font-weight: 600;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
 .container-fuild {
   align-items: center;
 }
@@ -91,4 +101,26 @@
   text-align: center;
   color: #813476;
   text-shadow: #f3d9ee;
+}
+.section-profile {
+  min-height: 100vh;
+  padding: 60px 0;
+}
+.section-learning {
+  background: ffffff;
+  min-height: 100vh;
+  padding: 60px 0;
+}
+.section-connect {
+  min-height: 100vh;
+  padding: 60px 0;
+}
+.table-responsive {
+  text-align: center; /* biar isi (tabel) bisa ditengah */
+}
+
+.table-responsive > table {
+  width: auto !important; /* override bootstrap width:100% */
+  margin: 0 auto !important; /* pusatkan tabel */
+  display: inline-table; /* biar ikut text-align:center */
 }
