@@ -1,21 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="home.style.css" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Portfolio</title>
   </head>
-  <body>
-    <h1>MY PORTOFOLIO</h1>
-    <p style="position: static">“Growth begins with the courage to try.”</p>
-    <h2></h2>
-    <h2>I'm Nilna Armina</h2>
-    <p>
+  <body class="body">
+    <nav class="navbar sticky-top bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><h2>MY PORTFOLIO</h2></a>
+  </div>
+</nav>
+</nav>
+    <br />
+    <div class="pembuka">
+    <p class="quotes">“Growth begins with the courage to try.”</p>
+  
+      <h2 class="nama">
+        <span class="im">I'm </span>
+        <span class="nama-utama">Nilna Armina</span>
+      </h2>
+
+    <p class="deskripsi">
       I am a digital creator in progress, shaping skills and experiences through
       continuous learning.
     </p>
-    <a href="tel:081234492264">Hubungi saya</a>
-    <img src="/foto nilna.jpeg" alt="" />
+    <div class="nomer">
+    <a href="tel:081234492264">my contact</a>
+    </div>
+      <div class="gambar-nil">
+        
+    <img src="/foto nilna.jpeg" alt="gambar" class="gambar"/>
+      </div>
+    </div>
+    <br><br>
+  <div class="tautan">
     <h2>My Learning Journey</h2>
     <ul>
       <li>
@@ -28,32 +52,30 @@
         <a href="https://linktr.ee/nilnaarmina">Project "My Portfolio"</a>
       </li>
     </ul>
-    <h2>Connect With Me</h2>
-    <p>Let’s connect and grow through shared ideas and experiences.</p>
-    <form action="">
-      <label for="fname">Your Name:</label><br />
-      <input type="text" id="fname" name="fname" /><br />
-      <label for="lname">E-mail:</label><br />
-      <input type="text" id="lname" name="lname" /><br />
-      <label for="sandi">Password</label><br />
-      <input type="text" id="sandi" name="sandi" /><br /><br />
-      <input type="submit" value="kirim pesan" />
-    </form>
-    <br /><br />
-    <h2>Activities I Participated In</h2>
-    <table>
+  </div>
+  
+  <div class="container-fuild">
+
+    <h2 class="judul mb-1">Activities I Participated In</h2>
+    <div class="table-responsive">
+    <table class="table table-borderless table-sm w-100">
+    <thead class="table-light">
       <tr>
-        <td>Pengalaman</td>
-        <td>Acara</td>
-        <td>Tahun</td>
+        <th>Experience</th>
+        <th>Program</th>
+        <th>Year</th>
       </tr>
+    </thead>
+
       <tr>
         <td>Micro Teaching</td>
         <td>Seminar</td>
         <td>2024</td>
       </tr>
+      </thead>
+    <tbody>
       <tr>
-        <td>Grounded From Young People</td>
+        <td>Youth Grounding People</td>
         <td>Seminar</td>
         <td>2025</td>
       </tr>
@@ -68,25 +90,43 @@
         <td>2025</td>
       </tr>
       <tr>
-        <td>Tafsir Camp</td>
-        <td>Religious Training Camp</td>
-        <td>2024</td>
-      </tr>
-      <tr>
-        <td>Tahfidz Camp</td>
-        <td>Religious Training Camp</td>
-        <td>2019 & 2024</td>
-      </tr>
-      <tr>
         <td>Beauty Class</td>
         <td>Workshop</td>
         <td>2025</td>
       </tr>
       <tr>
+        <td>Qur'anic Tafsir Camp</td>
+        <td>Religious Training Camp</td>
+        <td>2024</td>
+      </tr>
+      <tr>
+        <td>Qur'an Memorization Camp</td>
+        <td>Religious Training Camp</td>
+        <td>2019 & 2024</td>
+      </tr>
+      
+      <tr>
         <td>Sanad Program</td>
         <td>Religious Learning&Certification</td>
         <td>2024</td>
       </tr>
+    </tbody>
     </table>
+    </div>
+
+  </div>
+  <div class="form">
+    <h2>Connect With Me</h2>
+    <p>Let’s connect and grow through shared ideas and experiences.</p>
+    <form action="">
+      <label for="fname">Your Name:</label><br />
+      <input type="text" id="fname" name="fname" /><br />
+      <label for="lname">E-mail:</label><br />
+      <input type="text" id="lname" name="lname" /><br />
+      <label for="sandi">Password</label><br />
+      <input type="text" id="sandi" name="sandi" /><br /><br />
+      <input type="submit" value="kirim pesan" />
+    </form>
+    </div>
   </body>
 </html>
